@@ -1,0 +1,16 @@
+Flaade: 25 fly
+Transponder-koder fundet: 20 af 25
+  mangler kode for OY-CDB
+  mangler kode for OY-OCM
+  mangler kode for OY-LKI
+  mangler kode for OY-DME
+  mangler kode for OY-ASH
+Lufthavne: 19191
+2026-12-02 v2026.12.02-planes-readsb-prod-0 [('v2026.12.02-planes-readsb-prod-0.tar.aa', 2.0), ('v2026.12.02-planes-readsb-prod-0.tar.ab', 1.57)]
+  hentet og pakket ud paa 62 s
+  spor fundet for 2 fly
+2026-12-03 v2026.12.03-planes-readsb-prod-0 [('v2026.12.03-planes-readsb-prod-0.tar.aa', 2.0), ('v2026.12.03-planes-readsb-prod-0.tar.ab', 1.54)]
+  hentet og pakket ud paa 41 s
+  spor fundet for 5 fly
+Flyvninger: 18
+flights.json skrevet
