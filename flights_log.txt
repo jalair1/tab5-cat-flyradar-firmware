@@ -1,0 +1,17 @@
+Flaade: 25 fly
+adsb.lol live-fejl: HTTP Error 429: Too Many Requests
+Transponder-koder fundet: 20 af 25
+  mangler kode for OY-CDB
+  mangler kode for OY-OCM
+  mangler kode for OY-LKI
+  mangler kode for OY-DME
+  mangler kode for OY-ASH
+Lufthavne: 19199
+2026-12-24 v2026.12.24-planes-readsb-prod-0 [('v2026.12.24-planes-readsb-prod-0.tar.aa', 2.0), ('v2026.12.24-planes-readsb-prod-0.tar.ab', 0.84)]
+  hentet og pakket ud paa 15 s
+  spor fundet for 0 fly
+2026-12-25 v2026.12.25-planes-readsb-prod-0 [('v2026.12.25-planes-readsb-prod-0.tar.aa', 2.0), ('v2026.12.25-planes-readsb-prod-0.tar.ab', 0.28)]
+  hentet og pakket ud paa 11 s
+  spor fundet for 3 fly
+Flyvninger: 5
+flights.json skrevet
