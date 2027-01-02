@@ -1,0 +1,16 @@
+Flaade: 25 fly
+Transponder-koder fundet: 20 af 25
+  mangler kode for OY-CDB
+  mangler kode for OY-OCM
+  mangler kode for OY-LKI
+  mangler kode for OY-DME
+  mangler kode for OY-ASH
+Lufthavne: 19210
+ingen udgivelse v2026.12.31-planes-readsb-prod-0 - HTTP Error 404: Not Found
+ingen udgivelse v2026.12.31-planes-readsb-staging-0 - HTTP Error 404: Not Found
+ingen udgivelse v2026.12.31-planes-readsb-prod-1 - HTTP Error 404: Not Found
+ingen udgivelse v2027.01.01-planes-readsb-prod-0 - HTTP Error 404: Not Found
+ingen udgivelse v2027.01.01-planes-readsb-staging-0 - HTTP Error 404: Not Found
+ingen udgivelse v2027.01.01-planes-readsb-prod-1 - HTTP Error 404: Not Found
+Flyvninger: 0
+Ingen dage hentet - flights.json uaendret
